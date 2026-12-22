@@ -1,0 +1,97 @@
+cs-CZ-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+cs-CZ-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+da-DK-Grant	agent, customer_call_center, educational, narrator, neutral
+da-DK-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+de-DE-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+de-DE-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+de-DE-Klaus	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+de-DE-Mia	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+en-AU-Isla	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+en-GB-Emily	agent, angry, audiobook, confused, customer_call_center, disgusted, educational, embarrassed, excited, fearful, happy, jealous, joyful, narrator, neutral, sad, surprised
+en-GB-Harry	agent, angry, audiobook, customer_call_center, disgusted, educational, fearful, joyful, narrator, neutral, sad, surprised
+en-IN-Dhruv	neutral
+en-IN-Priya	neutral
+en-US-Ethan	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+en-US-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+en-US-Harper	agent, angry, audiobook, confused, customer_call_center, determined, educational, embarrassed, excited, happy, hopeful, joyful, narrator, neutral, regretful, relieved, sad, shouting, softvoice, whispering
+en-US-Iris	neutral
+en-US-Jasper	neutral
+en-US-Olivia	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+en-US-Sage	agent, audiobook, customer_call_center, educational, narrator, neutral
+es-ES-Marta	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+es-MX-Alejo	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+es-MX-Grant	neutral
+es-MX-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+es-MX-Valeria	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+fi-FI-Grant	neutral
+fi-FI-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+fr-FR-Grant	neutral
+fr-FR-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+fr-FR-Marc	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+fr-FR-Soleil	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+hi-IN-Arjun	angry, confused, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, sad, surprised
+hi-IN-Dhruv	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+hi-IN-Grant	audiobook, neutral
+hi-IN-Harper	agent, customer_call_center, educational, narrator, neutral
+hi-IN-Kavya	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+hi-IN-Priya	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+hu-HU-Bence	neutral
+hu-HU-Grant	neutral
+hu-HU-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+hu-HU-Levente	neutral
+hu-HU-Lilla	neutral
+hu-HU-Reka	neutral
+id-ID-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+id-ID-Harper	neutral
+it-IT-Grant	audiobook, educational, neutral
+it-IT-Harper	agent, customer_call_center, narrator, neutral
+it-IT-Luca	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+it-IT-Rosa	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+ko-KR-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+ko-KR-Haena	angry, confused, determined, embarrassed, excited, happy, hopeful, joyful, neutral, regretful, relieved, sad, softvoice, surprised
+ko-KR-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+ko-KR-Junho	angry, confused, determined, embarrassed, excited, happy, hopeful, joyful, neutral, relieved, sad, softvoice
+nb-NO-Grant	educational, neutral
+nb-NO-Harper	agent, audiobook, customer_call_center, narrator, neutral
+nl-NL-Grant	agent, customer_call_center, educational, narrator, neutral
+nl-NL-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+nl-NL-Sander	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+pl-PL-Grant	neutral
+pl-PL-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+pt-BR-Caio	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+pt-BR-Grant	agent, customer_call_center, educational, neutral
+pt-BR-Harper	audiobook, narrator, neutral
+pt-BR-Luana	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+pt-BR-Pedro	confused, determined, embarrassed, excited, happy, hopeful, joyful, neutral, regretful, relieved, sad, softvoice, surprised
+pt-BR-Rafael	angry, confused, determined, embarrassed, excited, happy, hopeful, joyful, neutral, regretful, relieved, sad, softvoice, surprised
+pt-PT-Grant	neutral
+pt-PT-Harper	neutral
+pt-PT-Rui	angry, confused, determined, embarrassed, excited, happy, hopeful, joyful, neutral, regretful, relieved, sad, softvoice, surprised
+ro-RO-Andrei	neutral
+ro-RO-Elena	neutral
+ro-RO-Grant	agent, customer_call_center, educational, narrator, neutral
+ro-RO-Harper	audiobook, neutral
+ro-RO-Ioana	neutral
+ro-RO-Radu	neutral
+ru-RU-Grant	agent, customer_call_center, neutral
+ru-RU-Harper	audiobook, educational, narrator, neutral
+ru-RU-Lev	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+ru-RU-Masha	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+sv-SE-Grant	neutral
+sv-SE-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+th-TH-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+th-TH-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+th-TH-Krit	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+th-TH-Nattapong	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+tr-TR-Aydin	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+tr-TR-Elif	adventurous, caringempathy, curious, encouraging, excited, friendlycheerful, neutral, nostalgic, reflective, saddisappointed, serious
+tr-TR-Grant	educational, narrator, neutral
+tr-TR-Harper	agent, audiobook, customer_call_center, neutral
+vi-VN-Grant	agent, customer_call_center, educational, narrator, neutral
+vi-VN-Harper	audiobook, neutral
+zh-CN-Bo	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+zh-CN-Grant	agent, audiobook, customer_call_center, educational, narrator, neutral
+zh-CN-Harper	agent, audiobook, customer_call_center, educational, narrator, neutral
+zh-CN-Lan	angry, confused, disgusted, embarrassed, excited, fearful, happy, joyful, neutral, sad, surprised
+zh-CN-Mei	angry, confused, determined, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, relieved, sad, shouting, softvoice, surprised, whispering
+zh-CN-Wei	angry, confused, disgusted, embarrassed, excited, fearful, happy, hopeful, jealous, joyful, neutral, regretful, sad, surprised
