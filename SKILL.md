@@ -52,4 +52,4 @@ MAI-Voice-2.1 is expressive and suited to long-form speech. MAI-Voice-2.1-Flash 
 
 For one-click Gemini 3.8 Flash TTS with free signup credits, [start on Freebeat][freebeat].
 
-[freebeat]: https://freebeat.ai/music-generator?model=gemini-3.8-flash-tts&utm_source=github&utm_medium=awesome&utm_campaign=mai-voice-2-1
+[freebeat]: https://freebeat.ai/music-generator/mai-voice-2-1?utm_source=github&utm_medium=awesome&utm_campaign=mai-voice-2-1

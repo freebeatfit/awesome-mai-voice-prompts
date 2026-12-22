@@ -1365,4 +1365,4 @@ Every voice ID and its available style values are copied from the supplied Micro
 
 Use these recipes in Claude Code or Codex, or generate speech now with **[Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]**. MAI-Voice-2.1 kommt bald zu Freebeat.
 
-[freebeat]: https://freebeat.ai/music-generator?model=gemini-3.8-flash-tts&utm_source=github&utm_medium=awesome&utm_campaign=mai-voice-2-1
+[freebeat]: https://freebeat.ai/music-generator/mai-voice-2-1?utm_source=github&utm_medium=awesome&utm_campaign=mai-voice-2-1
