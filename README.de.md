@@ -16,7 +16,7 @@ Durchsuchen und kopieren Sie die genauen MAI-Voice-2.1-Einstellungen für fal. M
 
 MAI-Voice-2.1 and MAI-Voice-2.1-Flash use the same inputs. `text` accepts 1–5,000 characters. `voice` is one of 97 IDs in 28 locales and 23 languages, and its locale prefix sets the spoken language. `style` is optional, but every voice supports its own subset of 33 styles. `output_format` is `mp3`, `wav` or `ogg_opus`, all 24 kHz mono. The expressive model is for long-form speech, while Flash targets low latency. On fal, the price is $22 / $15 per 1M characters. The models were released on Microsoft Foundry on 2026-10-01 and became available on fal on 2026-12-21.
 
-Exact MAI recipes link to the fal playground. Freebeat does not run MAI-Voice yet. Use the live Gemini 3.8 Flash TTS tool above today.
+Exact MAI recipes link to the fal playground. Use the live Gemini 3.8 Flash TTS tool above today.
 
 ## Browse recipes
 

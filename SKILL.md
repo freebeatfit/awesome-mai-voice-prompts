@@ -26,7 +26,7 @@ git clone https://github.com/freebeatfit/awesome-mai-voice-prompts.git ~/.agents
 
 ## Generate with Freebeat
 
-Open [Gemini 3.8 Flash TTS on Freebeat][freebeat] and sign up for free credits. Paste the spoken text and click Generate. Freebeat does not run MAI-Voice yet.
+Open [Gemini 3.8 Flash TTS on Freebeat][freebeat] and sign up for free credits. Paste the spoken text and click Generate.
 
 ## Generate with fal
 
