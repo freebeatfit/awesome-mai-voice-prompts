@@ -4,7 +4,7 @@
 
 **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat -->
 
-Freebeat 是今天一键生成语音的入口。本合集收录 36 条 Microsoft AI MAI-Voice-2.1（富有表现力、适合长文本）和 MAI-Voice-2.1-Flash（低延迟）配方，包含声音、支持的风格、台词和多地区用例。MAI-Voice-2.1 は Freebeat に近日登場します。
+Freebeat なら、今すぐワンクリックで音声を生成できます。このコレクションには、Microsoft AI の MAI-Voice-2.1（表現力豊かで長文向け）と MAI-Voice-2.1-Flash（低遅延）でそのまま使えるレシピを36件収録しています。音声、対応スタイル、台詞、さまざまな地域の用例つきです。MAI-Voice-2.1 は Freebeat に近日登場します。
 
 fal の MAI-Voice-2.1 設定を参照してコピーできます。 MAI-Voice-2.1 は Freebeat に近日登場します。
 
