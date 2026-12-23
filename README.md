@@ -2,21 +2,21 @@
 
 # Awesome MAI Voice Prompts: Microsoft MAI-Voice-2.1 & Flash
 
-**[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat -->
+**[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat -->
 
-Freebeat is the one-click place to generate speech today. This collection has 36 copy-ready recipes for Microsoft AI’s MAI-Voice-2.1 (expressive, long-form) and MAI-Voice-2.1-Flash (low latency), with voices, supported styles, text and use cases across many locales. MAI-Voice-2.1 is coming to Freebeat next.
+Freebeat is the one-click place to generate speech today. This collection has 36 copy-ready recipes for Microsoft AI’s MAI-Voice-2.1 (expressive, long-form) and MAI-Voice-2.1-Flash (low latency), with voices, supported styles, text and use cases across many locales. MAI-Voice-2.1 and Flash are live on Freebeat.
 
-Browse, bookmark and copy exact MAI-Voice-2.1 settings for fal. MAI-Voice-2.1 is coming to Freebeat next.
+Browse, bookmark and copy exact MAI-Voice-2.1 settings, then run them on Freebeat.
 
 | Freebeat (live today) | This README (MAI settings) |
 | --- | --- |
-| [Generate speech with Gemini 3.8 Flash TTS on Freebeat][freebeat] · Free credits at signup | Read the spoken text and choose the listed voice, style and output format on fal. |
+| [Generate speech with MAI-Voice-2.1 on Freebeat][freebeat] · Free credits at signup | Read the spoken text and choose the listed voice, style and output format on Freebeat or fal. |
 
 ## Model facts
 
 MAI-Voice-2.1 and MAI-Voice-2.1-Flash use the same inputs. `text` accepts 1–5,000 characters. `voice` is one of 97 IDs in 28 locales and 23 languages, and its locale prefix sets the spoken language. `style` is optional, but every voice supports its own subset of 33 styles. `output_format` is `mp3`, `wav` or `ogg_opus`, all 24 kHz mono. The expressive model is for long-form speech, while Flash targets low latency. On fal, the price is $22 / $15 per 1M characters. The models were released on Microsoft Foundry on 2026-10-01 and became available on fal on 2026-12-21.
 
-Exact MAI recipes link to the fal playground. Use the live Gemini 3.8 Flash TTS tool above today.
+Run any recipe with MAI-Voice-2.1 on Freebeat above. Each one also links to the fal playground.
 
 ## Browse recipes
 
@@ -40,7 +40,7 @@ Published examples keep the provider wording and settings. Freebeat original rec
 
 `mai-voice-2.1` · `en-US-Grant` · `audiobook` · `English` · `mp3`
 
-[Spoken text file](data/prompts/the-night-train.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech)
+[Spoken text file](data/prompts/the-night-train.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech)
 
 **Why it works**  
 A long-form arc with a quiet reveal gives the narrator room to sustain attention.
@@ -73,7 +73,7 @@ By the time the night train reached the coast, everyone in the carriage was asle
 
 `mai-voice-2.1` · `zh-CN-Harper` · `audiobook` · `Chinese` · `mp3`
 
-[Spoken text file](data/prompts/winter-light.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech)
+[Spoken text file](data/prompts/winter-light.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech)
 
 **Why it works**  
 短句和画面感适合有声书开场，中文 locale 直接决定 spoken language。
@@ -106,7 +106,7 @@ By the time the night train reached the coast, everyone in the carriage was asle
 
 `flash` · `hi-IN-Grant` · `audiobook` · `English` · `mp3`
 
-[Spoken text file](data/prompts/monsoon-letter.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/monsoon-letter.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A restrained literary passage benefits from the audiobook style and a measured Flash voice.
@@ -139,7 +139,7 @@ When the monsoon reached the old station, the letter was already waiting beneath
 
 `flash` · `pt-BR-Harper` · `narrator` · `Portuguese` · `mp3`
 
-[Spoken text file](data/prompts/olive-grove.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/olive-grove.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The narrator style keeps the Portuguese travel scene clear while leaving space for its reflective cadence.
@@ -175,7 +175,7 @@ O sol ainda toca as folhas de oliveira quando a aldeia acorda. No caminho para c
 
 `flash` · `en-US-Olivia` · `excited` · `English` · `mp3`
 
-[Spoken text file](data/prompts/music-video-intro.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/music-video-intro.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A clean three-beat build makes a strong opening card for a music video.
@@ -208,7 +208,7 @@ Tonight, the city is a stage. Turn the lights down, turn the music up, and follo
 
 `flash` · `zh-CN-Mei` · `joyful` · `Chinese` · `mp3`
 
-[Spoken text file](data/prompts/freebeat-creator-read.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/freebeat-creator-read.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The two-sentence ad read moves from promise to action with a bright Mandarin delivery.
@@ -241,7 +241,7 @@ The two-sentence ad read moves from promise to action with a bright Mandarin del
 
 `flash` · `es-ES-Marta` · `encouraging` · `Spanish` · `mp3`
 
-[Spoken text file](data/prompts/saas-product-demo.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/saas-product-demo.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The encouraging style makes a product demo invitation feel direct without losing warmth.
@@ -274,7 +274,7 @@ Presenta tu producto con una voz que suena clara, cercana y lista para empezar. 
 
 `flash` · `fr-FR-Soleil` · `excited` · `French` · `mp3`
 
-[Spoken text file](data/prompts/weekend-travel-ad.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/weekend-travel-ad.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The excited style gives a travel ad an easy lift across its two visual beats.
@@ -310,7 +310,7 @@ Ce week-end, laissez la ville derrière vous. Un train, une fenêtre ouverte, et
 
 `mai-voice-2.1` · `en-US-Harper` · `joyful` · `English` · `mp3`
 
-[Spoken text file](data/prompts/fal-welcome-plus.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Published example · fal · fal · [microsoft/mai-voice-2.1/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech)
+[Spoken text file](data/prompts/fal-welcome-plus.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Published example · fal · fal · [microsoft/mai-voice-2.1/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/text-to-speech)
 
 **Why it works**  
 Published fal input with the documented voice, style and output format lets readers compare the expressive variant.
@@ -343,7 +343,7 @@ Hello! This is MAI Voice from Microsoft, running on fal. It speaks with natural 
 
 `flash` · `en-US-Harper` · `joyful` · `English` · `mp3`
 
-[Spoken text file](data/prompts/fal-welcome-flash.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Published example · fal · fal · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/fal-welcome-flash.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Published example · fal · fal · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The same published line and settings make the low-latency Flash endpoint easy to compare with the expressive model.
@@ -376,7 +376,7 @@ Hello! This is MAI Voice from Microsoft, running on fal. It speaks with natural 
 
 `mai-voice-2.1` · `en-US-Harper` · `joyful` · `English` · `mp3`
 
-[Spoken text file](data/prompts/microsoft-natural-speech.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Published example · Microsoft AI · Microsoft AI · [MAI Voice 2 · Microsoft AI](https://microsoft.ai/models/mai-voice-2/)
+[Spoken text file](data/prompts/microsoft-natural-speech.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Published example · Microsoft AI · Microsoft AI · [MAI Voice 2 · Microsoft AI](https://microsoft.ai/models/mai-voice-2/)
 
 **Why it works**  
 This short published Microsoft line is a clean podcast ident and a useful sanity check for the default voice pairing.
@@ -409,7 +409,7 @@ Text-to-speech made natural.
 
 `flash` · `de-DE-Mia` · `excited` · `English` · `mp3`
 
-[Spoken text file](data/prompts/podcast-cold-open.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/podcast-cold-open.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A deliberate question at the top gives a podcast host a natural turn into the episode.
@@ -445,7 +445,7 @@ Before we begin, remember the question that brought you here: what changes when 
 
 `flash` · `en-US-Ethan` · `determined` · `English` · `mp3`
 
-[Spoken text file](data/prompts/game-guardian.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/game-guardian.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The determined style gives a game character a firm objective with clear playable beats.
@@ -478,7 +478,7 @@ You have one chance to cross this bridge. Speak your name, show your courage, an
 
 `flash` · `tr-TR-Aydin` · `serious` · `Turkish` · `mp3`
 
-[Spoken text file](data/prompts/comic-rival.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/comic-rival.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Turkish rival line uses a serious style for a confident game confrontation.
@@ -511,7 +511,7 @@ Bu yarış burada bitmedi. Bir adım öndeyim, ama seni hafife alacak kadar apta
 
 `flash` · `de-DE-Klaus` · `confused` · `English` · `mp3`
 
-[Spoken text file](data/prompts/cozy-robot.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/cozy-robot.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 Short observations and a question let a character voice reveal curiosity through confusion.
@@ -544,7 +544,7 @@ Unidentified object: warm, fragrant, and held with two hands. Is this what human
 
 `flash` · `th-TH-Krit` · `serious` · `Thai` · `mp3`
 
-[Spoken text file](data/prompts/fantasy-guide.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/fantasy-guide.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Thai fantasy guide uses an adventurous world premise while keeping each instruction intelligible.
@@ -580,7 +580,7 @@ The Thai fantasy guide uses an adventurous world premise while keeping each inst
 
 `flash` · `zh-CN-Lan` · `happy` · `Chinese` · `mp3`
 
-[Spoken text file](data/prompts/mandarin-product-demo.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/mandarin-product-demo.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A language switch inside one demo tests how a locale-anchored voice handles a multilingual script.
@@ -613,7 +613,7 @@ A language switch inside one demo tests how a locale-anchored voice handles a mu
 
 `flash` · `ko-KR-Junho` · `excited` · `Korean` · `mp3`
 
-[Spoken text file](data/prompts/korean-fashion-demo.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/korean-fashion-demo.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Korean product line pairs an energetic style with two concise calls to action.
@@ -646,7 +646,7 @@ The Korean product line pairs an energetic style with two concise calls to actio
 
 `flash` · `hi-IN-Kavya` · `excited` · `Hindi` · `mp3`
 
-[Spoken text file](data/prompts/hindi-app-launch.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/hindi-app-launch.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Hindi launch copy stays in its own language and uses a clear, upbeat style for a mobile demo.
@@ -679,7 +679,7 @@ The Hindi launch copy stays in its own language and uses a clear, upbeat style f
 
 `flash` · `es-MX-Valeria` · `joyful` · `Spanish` · `mp3`
 
-[Spoken text file](data/prompts/spanish-travel-teaser.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/spanish-travel-teaser.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The joyful Spanish teaser gives each imperative a distinct beat for social edits.
@@ -715,7 +715,7 @@ Tu próximo destino está más cerca de lo que imaginas. Abre el mapa, elige la 
 
 `flash` · `en-GB-Emily` · `sad` · `English` · `mp3`
 
-[Spoken text file](data/prompts/customer-apology.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/customer-apology.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The sad style acknowledges the problem before moving into a concrete support promise.
@@ -748,7 +748,7 @@ I found your order and I can see what happened. I am sorry for the delay, and I 
 
 `flash` · `fr-FR-Harper` · `customer_call_center` · `French` · `mp3`
 
-[Spoken text file](data/prompts/french-concierge.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/french-concierge.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The customer-call-center style keeps a French service update precise and calm.
@@ -781,7 +781,7 @@ Bonjour, votre réservation est confirmée pour demain à dix-neuf heures. Si vo
 
 `flash` · `de-DE-Grant` · `customer_call_center` · `German` · `mp3`
 
-[Spoken text file](data/prompts/german-order-update.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/german-order-update.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A neutral German service update benefits from the dedicated customer-call-center style.
@@ -814,7 +814,7 @@ Gute Nachrichten: Ihre Bestellung ist unterwegs und kommt voraussichtlich morgen
 
 `flash` · `tr-TR-Harper` · `customer_call_center` · `Turkish` · `mp3`
 
-[Spoken text file](data/prompts/turkish-support.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/turkish-support.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Turkish support message moves from reassurance to action in two clear sentences.
@@ -850,7 +850,7 @@ Siparişinizle ilgili her şeyi kontrol ettim. Bir sonraki adımı şimdi birlik
 
 `flash` · `en-US-Sage` · `educational` · `English` · `mp3`
 
-[Spoken text file](data/prompts/audiobook-chapter.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/audiobook-chapter.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The educational style gives a textbook-like explanation a steady, listenable rhythm.
@@ -883,7 +883,7 @@ A river remembers every season through the stones it moves. To study its path, b
 
 `flash` · `pt-BR-Grant` · `educational` · `Portuguese` · `mp3`
 
-[Spoken text file](data/prompts/portuguese-lesson.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/portuguese-lesson.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Portuguese science paragraph is compact enough for a lesson card and uses a documented educational style.
@@ -916,7 +916,7 @@ O som viaja em ondas. Quando a vibração encontra o ouvido, o cérebro transfor
 
 `flash` · `th-TH-Grant` · `educational` · `Thai` · `mp3`
 
-[Spoken text file](data/prompts/thai-museum-guide.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/thai-museum-guide.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A Thai museum guide line gives learners a concrete object and a clear explanatory arc.
@@ -949,7 +949,7 @@ A Thai museum guide line gives learners a concrete object and a clear explanator
 
 `flash` · `zh-CN-Grant` · `educational` · `Chinese` · `mp3`
 
-[Spoken text file](data/prompts/chinese-science.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/chinese-science.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Mandarin explanation uses two connected sentences to make a science concept easy to follow.
@@ -985,7 +985,7 @@ The Mandarin explanation uses two connected sentences to make a science concept 
 
 `flash` · `en-AU-Isla` · `whispering` · `English` · `mp3`
 
-[Spoken text file](data/prompts/music-video-voiceover.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/music-video-voiceover.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A whispering voice-over leaves room for the music and creates an intimate behind-the-scenes reel.
@@ -1018,7 +1018,7 @@ The chorus was written at 2 a.m., when the room was quiet and the melody finally
 
 `flash` · `en-US-Ethan` · `shouting` · `English` · `mp3`
 
-[Spoken text file](data/prompts/game-trailer-hype.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/game-trailer-hype.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 Short exclamations give a game trailer clean edit points and a high-energy finish.
@@ -1051,7 +1051,7 @@ The doors are open! The crowd is ready! Step into the arena and make your move!
 
 `flash` · `ko-KR-Haena` · `softvoice` · `Korean` · `mp3`
 
-[Spoken text file](data/prompts/korean-asmr.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/korean-asmr.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The softvoice style keeps the Korean ASMR script close and calm for a short vertical video.
@@ -1084,7 +1084,7 @@ The softvoice style keeps the Korean ASMR script close and calm for a short vert
 
 `flash` · `hi-IN-Priya` · `happy` · `Hindi` · `mp3`
 
-[Spoken text file](data/prompts/hindi-reel.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/hindi-reel.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The Hindi reel copy opens with a simple invitation and ends on a bright emotional cue.
@@ -1120,7 +1120,7 @@ The Hindi reel copy opens with a simple invitation and ends on a bright emotiona
 
 `flash` · `en-US-Olivia` · `shouting` · `English` · `mp3`
 
-[Spoken text file](data/prompts/shouting-hype.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/shouting-hype.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The shouting style turns a short line into a ready-to-cut concert or creator-event peak.
@@ -1153,7 +1153,7 @@ This is the final beat! Hands up, voices loud, and let the whole room move toget
 
 `flash` · `de-DE-Mia` · `whispering` · `English` · `mp3`
 
-[Spoken text file](data/prompts/whisper-asmr.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/whisper-asmr.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The whispering style makes the two-level sound image work for an ASMR opening.
@@ -1186,7 +1186,7 @@ Listen closely. Beneath the rain, there is a second rhythm, softer than a heartb
 
 `flash` · `fr-FR-Soleil` · `sad` · `French` · `mp3`
 
-[Spoken text file](data/prompts/french-heartfelt.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/french-heartfelt.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 A sad French delivery gives the single image a clear emotional contour without extra direction controls.
@@ -1219,7 +1219,7 @@ Je garde cette dernière lumière allumée, juste assez longtemps pour retrouver
 
 `flash` · `th-TH-Nattapong` · `excited` · `Thai` · `mp3`
 
-[Spoken text file](data/prompts/thai-celebration.txt) · **[Generate speech with Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
+[Spoken text file](data/prompts/thai-celebration.txt) · **[Generate speech with MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]** <!-- freebeat --> · Freebeat original recipe · Freebeat · Microsoft AI · [microsoft/mai-voice-2.1/flash/text-to-speech](https://fal.ai/models/microsoft/mai-voice-2.1/flash/text-to-speech)
 
 **Why it works**  
 The excited Thai line is built for a celebratory music-video cut with a natural final lift.
@@ -1363,6 +1363,6 @@ Every voice ID and its available style values are copied from the supplied Micro
 
 [Install as a skill](SKILL.md) · [JSON catalog](data/prompts.json)
 
-Use these recipes in Claude Code or Codex, or generate speech now with **[Gemini 3.8 Flash TTS on Freebeat · Free credits at signup →][freebeat]**. MAI-Voice-2.1 is coming to Freebeat next.
+Use these recipes in Claude Code or Codex, or generate speech now with **[MAI-Voice-2.1 on Freebeat · Free credits at signup →][freebeat]**. MAI-Voice-2.1 and Flash are live on Freebeat.
 
 [freebeat]: https://freebeat.ai/music-generator/mai-voice-2-1?utm_source=github&utm_medium=awesome&utm_campaign=mai-voice-2-1
